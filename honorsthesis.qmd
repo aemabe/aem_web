@@ -6,6 +6,6 @@ To view my senior honors thesis, you may either click on the following link or v
 
 - [Changepoint Analysis on Marathon and Half Marathon Data; An Insight on Annual Record Trends and Recent Major Marathon Performances](projects/Thesis.pdf)
 
-<div style="position: absolute; left: 50%; transform: translateX(-50%); width: 90vw; margin-top: 132px;">
-  <iframe src="projects/Thesis.pdf#zoom=page-width" style="width: 100%; height: 90vh; border: none;"></iframe>
+<div style="position: absolute; right: -48%; transform: translateX(-50%); width: 90vw; margin-top: 69px;">
+  <iframe src="projects/Thesis.pdf#zoom=page-width" style="width: 78%; height: 90vh; border: none;"></iframe>
 </div>

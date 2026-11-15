@@ -1,10 +1,12 @@
 <p style="text-align: center;">
-<img src="Abigail_headshot.jpg" width="400px" height="400px" style="object-fit: cover; object-position: 50% 32%; border: 3px solid #333; margin-bottom: 30px;"/>
+<img src="Abigail_headshot.jpg" width="400px" height="410px" style="object-fit: cover; object-position: 60% 36%; border: 3px solid #333; margin-bottom: 30px;"/>
 </p>
 
-I am a Senior at UNC Chapel Hill majoring in Biology and Statistics with a minor in Data-science. After graduation, I plan on attending a Masters program to further my education in these subjects. A few of my research interests include Bayesian Statistics, Marathon Running, Visualization, and Decision Science.
+I am a second-year Master's student in Biostatistics at the University of North Carolina at Chapel Hill (UNC), where I previously earned a B.S. in Statistics and Analytics and a B.A. in Biology, with a minor in Data Science. My academic interests include Bayesian statistics, biostatistics, clinical trial methodology, extreme value theory, marathon running, data visualization, and decision science.
 
-I have proficient experience in both R and Python coding languages. Over the summers of 2023 and 2024, I interned for UCB Biosciences as a Benefit Risk Analysis Intern, and I will return to intern with UCB in the summer of 2025 as a Biostatistician intern. At UNC Chapel Hill, I am a member of Tri Beta, Alpha phi Omega, and the Sports Analysis Intelligence Laboratory.
+I have experience working with R, Python, SAS, and other statistical programming tools. I currently work as a Biostatistician Intern at UCB Biosciences, where I contribute to statistical work in clinical development, building on my previous experience in benefit-risk analysis. My research at UNC focuses on extreme value theory and trends in elite marathon and half-marathon performances, in collaboration with Dr. Richard Smith. I am also involved with the Sports Analytics Intelligence Laboratory (SAIL) as a Graduate Advisor, where I mentor undergraduate students and help organize research and professional development opportunities.
+
+Outside of research and work, I enjoy being involved in the UNC community through teaching, mentoring, and student organizations. I also enjoy running, swimming and being active!
 
 [Abigail Mabe's CV](Abigail_CV1.pdf)
 

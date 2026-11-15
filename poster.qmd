@@ -14,6 +14,6 @@ spread of the disease across populations.
 
 ---
 
-<div style="position: absolute; left: 50%; transform: translateX(-50%); width: 90vw; margin-top: 132px;">
-  <iframe src="projects/poster1.pdf#zoom=page-width" style="width: 100%; height: 90vh; border: none;"></iframe>
+<div style="position: absolute; left: 50%; transform: translateX(-50%); width: 90vw; margin-top: 69px;">
+  <iframe src="projects/poster1.pdf" style="width: 100%; height: 90vh; border: none;"></iframe>
 </div>

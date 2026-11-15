@@ -1,0 +1,13 @@
+---
+title: "EVA 2025 Contributed Talk"
+---
+
+<iframe
+  src="https://uncch.hosted.panopto.com/Panopto/Pages/Embed.aspx?id=a3641b90-7fe1-4fbb-adc8-b41a00196a43&autoplay=false&offerviewer=true&showtitle=true&showbrand=true&captions=false&interactivity=all"
+  width="100%"
+  style="aspect-ratio: 16 / 9; border: 1px solid #ddd;"
+  allowfullscreen
+  allow="autoplay; fullscreen">
+</iframe>
+
+[Open the video in Panopto](https://uncch.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=a3641b90-7fe1-4fbb-adc8-b41a00196a43)

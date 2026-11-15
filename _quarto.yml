@@ -17,13 +17,20 @@ website:
         - href: aboutme.qmd
           text: "About Me"
         - text: "Project Teams"
-          href: proj.qmd
+          menu:
+            - text: "Sports Analytics Intelligence Laboratory"
+              href: proj.qmd
+            - text: "Benefit-Risk Global Collective"
+              href: https://br-visualization.github.io/brdevs/
+              target: _blank
         - text: "Independent Research"
           menu:
             - text: "Senior Honors Thesis"
               href: honorsthesis.qmd
             - text: "Poster Presentations"
               href: poster.qmd
+            - text: "2025 EVA Contributed Talk"
+              href: video.qmd
 
 format:
   html:
