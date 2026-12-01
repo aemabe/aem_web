@@ -1,9 +1,38 @@
-# Sports Analysis Intelligence Laboratory
+# Sports Analytics Intelligence Laboratory
+
 <p style="text-align: center;">
-<img src="SAIL.png" width="400px" height="400px" style="object-fit: cover; object-position: 60% 50%; border: 3px solid #333; margin-bottom: 30px;"/>
+<img src="SAIL.png" alt="SAIL logo" style="width: 100%; max-width: 400px; aspect-ratio: 1 / 1; object-fit: cover; object-position: 60% 50%; border: 3px solid #333; border-radius: 8px; box-shadow: 0 4px 14px rgba(0,0,0,0.12); margin-bottom: 30px;"/>
 </p>
 
-## Purpose of SAIL
-We firmly believe that sports analytics can be useful in helping athletes and coaches improve performance and gain competitive advantages. We aim to support our university’s athletic programs through application-based research in sports analytics. SAIL’s diverse data science skills can be useful in extracting innovative insights from the data you regularly collect or the data to which you have access. Through private consulting, we ensure that any discoveries from your data, remain between the SAIL team and yours.
+*Application-based sports analytics research in support of our university's athletic programs.*
 
-### Linkedin: [Sports Analysis Intelligence Laboratory](https://www.linkedin.com/search/results/all/?heroEntityKey=urn%3Ali%3Aorganization%3A100299519&keywords=Sports%20Analysis%20Intelligence%20Laboratory&origin=ENTITY_SEARCH_HOME_HISTORY&sid=%2Cbs)
+## Purpose of SAIL
+
+We firmly believe that sports analytics can be useful in helping athletes and coaches improve performance and gain competitive advantages. We aim to support our university's athletic programs through application-based research in sports analytics.
+
+## What We Offer
+
+::: {.grid}
+
+::: {.g-col-12 .g-col-md-4}
+### Insights from your data
+SAIL's diverse data science skills can extract innovative insights from the data you regularly collect or have access to.
+:::
+
+::: {.g-col-12 .g-col-md-4}
+### Research that applies
+Our work is application-based, aimed at helping athletes and coaches improve performance and gain competitive advantages.
+:::
+
+::: {.g-col-12 .g-col-md-4}
+### Private consulting
+Any discoveries from your data remain between the SAIL team and yours.
+:::
+
+:::
+
+***
+
+## Connect With Us
+
+[Find SAIL on LinkedIn](https://www.linkedin.com/search/results/all/?heroEntityKey=urn%3Ali%3Aorganization%3A100299519&keywords=Sports%20Analysis%20Intelligence%20Laboratory&origin=ENTITY_SEARCH_HOME_HISTORY&sid=%2Cbs){.btn .btn-outline-primary target="_blank"}

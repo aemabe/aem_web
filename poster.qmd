@@ -1,19 +1,29 @@
+## Poster 1: Influenza Spread in an SVIR Model
+
+*Modeling how vaccination rate, vaccine efficacy, and recovery rate shape influenza spread in rural vs. urban populations.*
+
+::: {.callout-note collapse="true" appearance="minimal"}
 ## Abstract
-The spread of infectious diseases such as influenza is influenced by various factors, one
-of the most significant being the efficacy of a vaccine. This is particularly relevant when
-comparing rural and urban populations, where access to vaccination can differ substantially. We
-aim to explore this phenomenon in greater depth by utilizing population data while toggling
-many key parameters in our model such as: vaccination rate ($\theta$), vaccination efficacy ($\epsilon$), andθ ϵ
-recovery rate ($\alpha$). The parameters will be modeled in a discrete Susceptible, Vaccinated, Infected,α
-Recovered (SVIR) model to assess their interactions with one another in a disease simulation. By
-viewing the changes in the proportion of initial susceptibles ($S_0$) that have not been infected ($q$), we can deduce how these factors interact to influence the spread of influenza. In addition to the
-basic SVIR model, we want to consider two strains of influenza, because typically influenza
-spreads many strains at a given time. By incorporating this variation, we aim to understand how
-slight differences in the virus, in conjunction with varying vaccine efficacies, can influence the
-spread of the disease across populations.
 
----
+The spread of infectious diseases such as influenza is influenced by various factors, one of the most significant being the efficacy of a vaccine. This is particularly relevant when comparing rural and urban populations, where access to vaccination can differ substantially. We aim to explore this phenomenon in greater depth by utilizing population data while toggling many key parameters in our model such as: vaccination rate ($\theta$), vaccination efficacy ($\epsilon$), and recovery rate ($\alpha$). The parameters will be modeled in a discrete Susceptible, Vaccinated, Infected, Recovered (SVIR) model to assess their interactions with one another in a disease simulation. By viewing the changes in the proportion of initial susceptibles ($S_0$) that have not been infected ($q$), we can deduce how these factors interact to influence the spread of influenza. In addition to the basic SVIR model, we want to consider two strains of influenza, because typically influenza spreads many strains at a given time. By incorporating this variation, we aim to understand how slight differences in the virus, in conjunction with varying vaccine efficacies, can influence the spread of the disease across populations.
+:::
 
-<div style="position: absolute; left: 50%; transform: translateX(-50%); width: 90vw; margin-top: 69px;">
-  <iframe src="projects/poster1.pdf" style="width: 100%; height: 90vh; border: none;"></iframe>
-</div>
+[Download poster (PDF)](projects/poster1.pdf){.btn .btn-outline-primary .btn-sm target="_blank"}
+
+<iframe src="projects/poster1.pdf" title="Influenza SVIR poster" style="width: 100%; height: 85vh; min-height: 500px; border: 1px solid #ddd; border-radius: 8px;"></iframe>
+
+***
+
+## Poster 2: Super Shoes and Marathon Performance
+
+*Using Extreme Value Theory, Bayesian statistics, and changepoint models to test whether super shoes changed marathon record trends.*
+
+::: {.callout-note collapse="true" appearance="minimal"}
+## Abstract
+
+Super shoes have been a recent phenomenon in the running community, with many top racers relying on them to boost their running economy. Many biological studies tackle this sensation, suggesting super shoes improve running efficiency. However, is there statistical evidence that these shoes are making a difference in recent marathon performances? In addition, can this recent phenomenon be generalized to observe significant changes in the trend of marathon records over the course of the last few decades? Through the use of Extreme Value Theory, Bayesian statistics, and multiple changepoint models, these questions are tackled in a two-part study. The first part analyzes the historical trends of marathon records, detecting no single event that has changed the trajectory of the fastest marathon times in a given year. The second part analyzes the recent impact of super shoes on marathon performances, establishing a correlation between the introduction of super shoes in 2017 and a significant difference in performance trends.
+:::
+
+[Download poster (PDF)](projects/MABE-Poster.pdf){.btn .btn-outline-primary .btn-sm target="_blank"}
+
+<iframe src="projects/MABE-Poster.pdf" title="Super shoes marathon poster" style="width: 100%; height: 85vh; min-height: 500px; border: 1px solid #ddd; border-radius: 8px;"></iframe>

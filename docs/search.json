@@ -11,41 +11,111 @@
     "href": "poster.html",
     "title": "Abigail Mabe's Personal Website",
     "section": "",
-    "text": "The spread of infectious diseases such as influenza is influenced by various factors, one of the most significant being the efficacy of a vaccine. This is particularly relevant when comparing rural and urban populations, where access to vaccination can differ substantially. We aim to explore this phenomenon in greater depth by utilizing population data while toggling many key parameters in our model such as: vaccination rate (\\(\\theta\\)), vaccination efficacy (\\(\\epsilon\\)), andθ ϵ recovery rate (\\(\\alpha\\)). The parameters will be modeled in a discrete Susceptible, Vaccinated, Infected,α Recovered (SVIR) model to assess their interactions with one another in a disease simulation. By viewing the changes in the proportion of initial susceptibles (\\(S_0\\)) that have not been infected (\\(q\\)), we can deduce how these factors interact to influence the spread of influenza. In addition to the basic SVIR model, we want to consider two strains of influenza, because typically influenza spreads many strains at a given time. By incorporating this variation, we aim to understand how slight differences in the virus, in conjunction with varying vaccine efficacies, can influence the spread of the disease across populations."
+    "text": "Modeling how vaccination rate, vaccine efficacy, and recovery rate shape influenza spread in rural vs. urban populations.\n\n\n\n\n\n\nNoteAbstract\n\n\n\n\n\nThe spread of infectious diseases such as influenza is influenced by various factors, one of the most significant being the efficacy of a vaccine. This is particularly relevant when comparing rural and urban populations, where access to vaccination can differ substantially. We aim to explore this phenomenon in greater depth by utilizing population data while toggling many key parameters in our model such as: vaccination rate (\\(\\theta\\)), vaccination efficacy (\\(\\epsilon\\)), and recovery rate (\\(\\alpha\\)). The parameters will be modeled in a discrete Susceptible, Vaccinated, Infected, Recovered (SVIR) model to assess their interactions with one another in a disease simulation. By viewing the changes in the proportion of initial susceptibles (\\(S_0\\)) that have not been infected (\\(q\\)), we can deduce how these factors interact to influence the spread of influenza. In addition to the basic SVIR model, we want to consider two strains of influenza, because typically influenza spreads many strains at a given time. By incorporating this variation, we aim to understand how slight differences in the virus, in conjunction with varying vaccine efficacies, can influence the spread of the disease across populations.\n\n\n\nDownload poster (PDF)"
   },
   {
-    "objectID": "poster.html#abstract",
-    "href": "poster.html#abstract",
+    "objectID": "poster.html#poster-1-influenza-spread-in-an-svir-model",
+    "href": "poster.html#poster-1-influenza-spread-in-an-svir-model",
     "title": "Abigail Mabe's Personal Website",
     "section": "",
-    "text": "The spread of infectious diseases such as influenza is influenced by various factors, one of the most significant being the efficacy of a vaccine. This is particularly relevant when comparing rural and urban populations, where access to vaccination can differ substantially. We aim to explore this phenomenon in greater depth by utilizing population data while toggling many key parameters in our model such as: vaccination rate (\\(\\theta\\)), vaccination efficacy (\\(\\epsilon\\)), andθ ϵ recovery rate (\\(\\alpha\\)). The parameters will be modeled in a discrete Susceptible, Vaccinated, Infected,α Recovered (SVIR) model to assess their interactions with one another in a disease simulation. By viewing the changes in the proportion of initial susceptibles (\\(S_0\\)) that have not been infected (\\(q\\)), we can deduce how these factors interact to influence the spread of influenza. In addition to the basic SVIR model, we want to consider two strains of influenza, because typically influenza spreads many strains at a given time. By incorporating this variation, we aim to understand how slight differences in the virus, in conjunction with varying vaccine efficacies, can influence the spread of the disease across populations."
+    "text": "Modeling how vaccination rate, vaccine efficacy, and recovery rate shape influenza spread in rural vs. urban populations.\n\n\n\n\n\n\nNoteAbstract\n\n\n\n\n\nThe spread of infectious diseases such as influenza is influenced by various factors, one of the most significant being the efficacy of a vaccine. This is particularly relevant when comparing rural and urban populations, where access to vaccination can differ substantially. We aim to explore this phenomenon in greater depth by utilizing population data while toggling many key parameters in our model such as: vaccination rate (\\(\\theta\\)), vaccination efficacy (\\(\\epsilon\\)), and recovery rate (\\(\\alpha\\)). The parameters will be modeled in a discrete Susceptible, Vaccinated, Infected, Recovered (SVIR) model to assess their interactions with one another in a disease simulation. By viewing the changes in the proportion of initial susceptibles (\\(S_0\\)) that have not been infected (\\(q\\)), we can deduce how these factors interact to influence the spread of influenza. In addition to the basic SVIR model, we want to consider two strains of influenza, because typically influenza spreads many strains at a given time. By incorporating this variation, we aim to understand how slight differences in the virus, in conjunction with varying vaccine efficacies, can influence the spread of the disease across populations.\n\n\n\nDownload poster (PDF)"
+  },
+  {
+    "objectID": "poster.html#poster-2-super-shoes-and-marathon-performance",
+    "href": "poster.html#poster-2-super-shoes-and-marathon-performance",
+    "title": "Abigail Mabe's Personal Website",
+    "section": "Poster 2: Super Shoes and Marathon Performance",
+    "text": "Poster 2: Super Shoes and Marathon Performance\nUsing Extreme Value Theory, Bayesian statistics, and changepoint models to test whether super shoes changed marathon record trends.\n\n\n\n\n\n\nNoteAbstract\n\n\n\n\n\nSuper shoes have been a recent phenomenon in the running community, with many top racers relying on them to boost their running economy. Many biological studies tackle this sensation, suggesting super shoes improve running efficiency. However, is there statistical evidence that these shoes are making a difference in recent marathon performances? In addition, can this recent phenomenon be generalized to observe significant changes in the trend of marathon records over the course of the last few decades? Through the use of Extreme Value Theory, Bayesian statistics, and multiple changepoint models, these questions are tackled in a two-part study. The first part analyzes the historical trends of marathon records, detecting no single event that has changed the trajectory of the fastest marathon times in a given year. The second part analyzes the recent impact of super shoes on marathon performances, establishing a correlation between the introduction of super shoes in 2017 and a significant difference in performance trends.\n\n\n\nDownload poster (PDF)"
   },
   {
     "objectID": "aboutme.html",
     "href": "aboutme.html",
-    "title": "Abigail Mabe's Personal Website",
+    "title": "About Me",
     "section": "",
-    "text": "I am a second-year Master’s student in Biostatistics at the University of North Carolina at Chapel Hill (UNC), where I previously earned a B.S. in Statistics and Analytics and a B.A. in Biology, with a minor in Data Science. My academic interests include Bayesian statistics, biostatistics, clinical trial methodology, extreme value theory, marathon running, data visualization, and decision science.\nI have experience working with R, Python, SAS, and other statistical programming tools. I currently work as a Biostatistician Intern at UCB Biosciences, where I contribute to statistical work in clinical development, building on my previous experience in benefit-risk analysis. My research at UNC focuses on extreme value theory and trends in elite marathon and half-marathon performances, in collaboration with Dr. Richard Smith. I am also involved with the Sports Analytics Intelligence Laboratory (SAIL) as a Graduate Advisor, where I mentor undergraduate students and help organize research and professional development opportunities.\nOutside of research and work, I enjoy being involved in the UNC community through teaching, mentoring, and student organizations. I also enjoy running, swimming and being active!\nAbigail Mabe’s CV\nTo view more information about my project teams, please visit the Project Teams tab.\nFor more information about my individual research, please visit one of the various drop-downs under Independent Research.\nContact Information:\n\nEmail:          abigailmabe03@gmail.com\nLinkedin:          Abigail Mabe"
+    "text": "Second-year Master’s student in Biostatistics at the University of North Carolina at Chapel Hill\nDownload my CV\n\n\nI am a second-year Master’s student in Biostatistics at the University of North Carolina at Chapel Hill (UNC), where I previously earned a B.S. in Statistics and Analytics and a B.A. in Biology, with a minor in Data Science. My academic interests include Bayesian statistics, biostatistics, clinical trial methodology, extreme value theory, marathon running, data visualization, and decision science.\n\n\n\nI have experience working with R, Python, SAS, and other statistical programming tools. I currently work as a Biostatistician Intern at UCB Biosciences, where I contribute to statistical work in clinical development, building on my previous experience in benefit-risk analysis.\nMy research at UNC focuses on extreme value theory and trends in elite marathon and half-marathon performances, in collaboration with Dr. Richard Smith. I am also involved with the Sports Analytics Intelligence Laboratory (SAIL) as a Graduate Advisor, where I mentor undergraduate students and help organize research and professional development opportunities.\n\n\n\nOutside of research and work, I enjoy being involved in the UNC community through teaching, mentoring, and student organizations. I also enjoy running, swimming and being active!\n\n\n\n\n\nProject teams: visit the Project Teams tab to learn more about my group work.\nIndependent research: use the drop-down under Independent Research to see my individual projects.\n\n\n\n\n\nEmail: abigailmabe03@gmail.com\nLinkedIn: Abigail Mabe"
   },
   {
-    "objectID": "honorsthesis.html#super-shoes-have-been-a-recent-phenomenon-in-the-running-community-with-many-top-racers-relying-on-them-to-boost-their-running-economy.-many-biological-studies-tackle-this-sensation-suggesting-super-shoes-improve-running-efficiency.-however-is-there-statistical-evidence-that-these-shoes-are-making-a-difference-in-recent-marathon-performances-in-addition-can-this-recent-phenomenon-be-generalized-to-observe-significant-changes-in-the-trend-of-marathon-records-over-the-course-of-the-last-few-decades-through-the-use-of-extreme-value-theory-bayesian-statistics-and-multiple-changepoint-models-these-questions-are-tackled-in-a-two-part-study.-the-first-part-analyzes-the-historical-trends-of-marathon-records-detecting-no-single-event-that-has-changed-the-trajectory-of-the-fastest-marathon-times-in-a-given-year.-the-second-part-analyzes-the-recent-impact-of-super-shoes-on-marathon-performances-establishing-a-correlation-between-the-introduction-of-super-shoes-in-2017-and-a-significant-difference-in-performance-trends.",
-    "href": "honorsthesis.html#super-shoes-have-been-a-recent-phenomenon-in-the-running-community-with-many-top-racers-relying-on-them-to-boost-their-running-economy.-many-biological-studies-tackle-this-sensation-suggesting-super-shoes-improve-running-efficiency.-however-is-there-statistical-evidence-that-these-shoes-are-making-a-difference-in-recent-marathon-performances-in-addition-can-this-recent-phenomenon-be-generalized-to-observe-significant-changes-in-the-trend-of-marathon-records-over-the-course-of-the-last-few-decades-through-the-use-of-extreme-value-theory-bayesian-statistics-and-multiple-changepoint-models-these-questions-are-tackled-in-a-two-part-study.-the-first-part-analyzes-the-historical-trends-of-marathon-records-detecting-no-single-event-that-has-changed-the-trajectory-of-the-fastest-marathon-times-in-a-given-year.-the-second-part-analyzes-the-recent-impact-of-super-shoes-on-marathon-performances-establishing-a-correlation-between-the-introduction-of-super-shoes-in-2017-and-a-significant-difference-in-performance-trends.",
+    "objectID": "honorsthesis.html",
+    "href": "honorsthesis.html",
     "title": "Abigail Mabe's Personal Website",
-    "section": "Super shoes have been a recent phenomenon in the running community, with many top racers relying on them to boost their running economy. Many biological studies tackle this sensation, suggesting super shoes improve running efficiency. However, is there statistical evidence that these shoes are making a difference in recent marathon performances? In addition, can this recent phenomenon be generalized to observe significant changes in the trend of marathon records over the course of the last few decades? Through the use of Extreme Value Theory, Bayesian statistics, and multiple changepoint models, these questions are tackled in a two-part study. The first part analyzes the historical trends of marathon records, detecting no single event that has changed the trajectory of the fastest marathon times in a given year. The second part analyzes the recent impact of super shoes on marathon performances, establishing a correlation between the introduction of super shoes in 2017 and a significant difference in performance trends.",
-    "text": "Super shoes have been a recent phenomenon in the running community, with many top racers relying on them to boost their running economy. Many biological studies tackle this sensation, suggesting super shoes improve running efficiency. However, is there statistical evidence that these shoes are making a difference in recent marathon performances? In addition, can this recent phenomenon be generalized to observe significant changes in the trend of marathon records over the course of the last few decades? Through the use of Extreme Value Theory, Bayesian statistics, and multiple changepoint models, these questions are tackled in a two-part study. The first part analyzes the historical trends of marathon records, detecting no single event that has changed the trajectory of the fastest marathon times in a given year. The second part analyzes the recent impact of super shoes on marathon performances, establishing a correlation between the introduction of super shoes in 2017 and a significant difference in performance trends.\n To view my senior honors thesis, you may either click on the following link or view the embedded pdf below:\n\nChangepoint Analysis on Marathon and Half Marathon Data; An Insight on Annual Record Trends and Recent Major Marathon Performances"
+    "section": "",
+    "text": "Changepoint Analysis on Marathon and Half Marathon Data: An Insight on Annual Record Trends and Recent Major Marathon Performances\n\n\n\n\n\n\nNoteAbstract\n\n\n\n\n\nSuper shoes have been a recent phenomenon in the running community, with many top racers relying on them to boost their running economy. Many biological studies tackle this sensation, suggesting super shoes improve running efficiency. However, is there statistical evidence that these shoes are making a difference in recent marathon performances? In addition, can this recent phenomenon be generalized to observe significant changes in the trend of marathon records over the course of the last few decades? Through the use of Extreme Value Theory, Bayesian statistics, and multiple changepoint models, these questions are tackled in a two-part study. The first part analyzes the historical trends of marathon records, detecting no single event that has changed the trajectory of the fastest marathon times in a given year. The second part analyzes the recent impact of super shoes on marathon performances, establishing a correlation between the introduction of super shoes in 2017 and a significant difference in performance trends.\n\n\n\nKey methods: Extreme Value Theory · Bayesian statistics · Multiple changepoint models\nDownload thesis (PDF)"
+  },
+  {
+    "objectID": "honorsthesis.html#abstract",
+    "href": "honorsthesis.html#abstract",
+    "title": "Abigail Mabe's Personal Website",
+    "section": "",
+    "text": "Super shoes have been a recent phenomenon in the running community, with many top racers relying on them to boost their running economy. Many biological studies tackle this sensation, suggesting super shoes improve running efficiency. However, is there statistical evidence that these shoes are making a difference in recent marathon performances? In addition, can this recent phenomenon be generalized to observe significant changes in the trend of marathon records over the course of the last few decades? Through the use of Extreme Value Theory, Bayesian statistics, and multiple changepoint models, these questions are tackled in a two-part study. The first part analyzes the historical trends of marathon records, detecting no single event that has changed the trajectory of the fastest marathon times in a given year. The second part analyzes the recent impact of super shoes on marathon performances, establishing a correlation between the introduction of super shoes in 2017 and a significant difference in performance trends.\n\n To view my senior honors thesis, you may either click on the following link or view the embedded pdf below:\n\nChangepoint Analysis on Marathon and Half Marathon Data; An Insight on Annual Record Trends and Recent Major Marathon Performances"
   },
   {
     "objectID": "proj.html",
     "href": "proj.html",
-    "title": "Sports Analysis Intelligence Laboratory",
+    "title": "Sports Analytics Intelligence Laboratory",
     "section": "",
-    "text": "We firmly believe that sports analytics can be useful in helping athletes and coaches improve performance and gain competitive advantages. We aim to support our university’s athletic programs through application-based research in sports analytics. SAIL’s diverse data science skills can be useful in extracting innovative insights from the data you regularly collect or the data to which you have access. Through private consulting, we ensure that any discoveries from your data, remain between the SAIL team and yours."
+    "text": "Application-based sports analytics research in support of our university’s athletic programs.\n\n\nWe firmly believe that sports analytics can be useful in helping athletes and coaches improve performance and gain competitive advantages. We aim to support our university’s athletic programs through application-based research in sports analytics.\n\n\n\n\n\n\nSAIL’s diverse data science skills can extract innovative insights from the data you regularly collect or have access to.\n\n\n\nOur work is application-based, aimed at helping athletes and coaches improve performance and gain competitive advantages.\n\n\n\nAny discoveries from your data remain between the SAIL team and yours.\n\n\n\n\n\n\nFind SAIL on LinkedIn"
   },
   {
     "objectID": "proj.html#purpose-of-sail",
     "href": "proj.html#purpose-of-sail",
-    "title": "Sports Analysis Intelligence Laboratory",
+    "title": "Sports Analytics Intelligence Laboratory",
     "section": "",
-    "text": "We firmly believe that sports analytics can be useful in helping athletes and coaches improve performance and gain competitive advantages. We aim to support our university’s athletic programs through application-based research in sports analytics. SAIL’s diverse data science skills can be useful in extracting innovative insights from the data you regularly collect or the data to which you have access. Through private consulting, we ensure that any discoveries from your data, remain between the SAIL team and yours."
+    "text": "We firmly believe that sports analytics can be useful in helping athletes and coaches improve performance and gain competitive advantages. We aim to support our university’s athletic programs through application-based research in sports analytics."
+  },
+  {
+    "objectID": "honorsthesis.html#senior-honors-thesis",
+    "href": "honorsthesis.html#senior-honors-thesis",
+    "title": "Abigail Mabe's Personal Website",
+    "section": "",
+    "text": "Changepoint Analysis on Marathon and Half Marathon Data: An Insight on Annual Record Trends and Recent Major Marathon Performances\n\n\n\n\n\n\nNoteAbstract\n\n\n\n\n\nSuper shoes have been a recent phenomenon in the running community, with many top racers relying on them to boost their running economy. Many biological studies tackle this sensation, suggesting super shoes improve running efficiency. However, is there statistical evidence that these shoes are making a difference in recent marathon performances? In addition, can this recent phenomenon be generalized to observe significant changes in the trend of marathon records over the course of the last few decades? Through the use of Extreme Value Theory, Bayesian statistics, and multiple changepoint models, these questions are tackled in a two-part study. The first part analyzes the historical trends of marathon records, detecting no single event that has changed the trajectory of the fastest marathon times in a given year. The second part analyzes the recent impact of super shoes on marathon performances, establishing a correlation between the introduction of super shoes in 2017 and a significant difference in performance trends.\n\n\n\nKey methods: Extreme Value Theory · Bayesian statistics · Multiple changepoint models\nDownload thesis (PDF)"
+  },
+  {
+    "objectID": "proj.html#what-we-offer",
+    "href": "proj.html#what-we-offer",
+    "title": "Sports Analytics Intelligence Laboratory",
+    "section": "",
+    "text": "SAIL’s diverse data science skills can extract innovative insights from the data you regularly collect or have access to.\n\n\n\nOur work is application-based, aimed at helping athletes and coaches improve performance and gain competitive advantages.\n\n\n\nAny discoveries from your data remain between the SAIL team and yours."
+  },
+  {
+    "objectID": "proj.html#connect-with-us",
+    "href": "proj.html#connect-with-us",
+    "title": "Sports Analytics Intelligence Laboratory",
+    "section": "",
+    "text": "Find SAIL on LinkedIn"
+  },
+  {
+    "objectID": "aboutme.html#background",
+    "href": "aboutme.html#background",
+    "title": "About Me",
+    "section": "",
+    "text": "I am a second-year Master’s student in Biostatistics at the University of North Carolina at Chapel Hill (UNC), where I previously earned a B.S. in Statistics and Analytics and a B.A. in Biology, with a minor in Data Science. My academic interests include Bayesian statistics, biostatistics, clinical trial methodology, extreme value theory, marathon running, data visualization, and decision science."
+  },
+  {
+    "objectID": "aboutme.html#research-and-work",
+    "href": "aboutme.html#research-and-work",
+    "title": "About Me",
+    "section": "",
+    "text": "I have experience working with R, Python, SAS, and other statistical programming tools. I currently work as a Biostatistician Intern at UCB Biosciences, where I contribute to statistical work in clinical development, building on my previous experience in benefit-risk analysis.\nMy research at UNC focuses on extreme value theory and trends in elite marathon and half-marathon performances, in collaboration with Dr. Richard Smith. I am also involved with the Sports Analytics Intelligence Laboratory (SAIL) as a Graduate Advisor, where I mentor undergraduate students and help organize research and professional development opportunities."
+  },
+  {
+    "objectID": "aboutme.html#beyond-the-lab",
+    "href": "aboutme.html#beyond-the-lab",
+    "title": "About Me",
+    "section": "",
+    "text": "Outside of research and work, I enjoy being involved in the UNC community through teaching, mentoring, and student organizations. I also enjoy running, swimming and being active!"
+  },
+  {
+    "objectID": "aboutme.html#explore-this-site",
+    "href": "aboutme.html#explore-this-site",
+    "title": "About Me",
+    "section": "",
+    "text": "Project teams: visit the Project Teams tab to learn more about my group work.\nIndependent research: use the drop-down under Independent Research to see my individual projects."
+  },
+  {
+    "objectID": "aboutme.html#contact",
+    "href": "aboutme.html#contact",
+    "title": "About Me",
+    "section": "",
+    "text": "Email: abigailmabe03@gmail.com\nLinkedIn: Abigail Mabe"
   }
 ]
